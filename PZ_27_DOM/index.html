@@ -25,6 +25,12 @@
       </form>
       <section aria-label="Список задач">
         <h2>Список</h2>
+        <label for="task-filter">Показать задачи</label>
+        <select id="task-filter">
+          <option value="all">Все</option>
+          <option value="active">Активные</option>
+          <option value="done">Выполненные</option>
+        </select>
         <ul id="task-list">
           <li class="task">
             <span class="task-text">Изучить структуру DOM</span>

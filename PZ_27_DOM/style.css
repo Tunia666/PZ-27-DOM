@@ -67,6 +67,12 @@ button:hover {
   border: 1px solid #d6e1ed;
   border-radius: 10px;
 }
+.task[hidden] {
+  display: none;
+}
+.task-text {
+  overflow-wrap: anywhere;
+}
 .actions {
   display: flex;
   gap: 6px;
